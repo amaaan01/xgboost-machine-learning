@@ -142,16 +142,6 @@ xgboost_classification.ipynb
 
 ---
 
-## Future Improvements
-
-- Hyperparameter tuning using GridSearchCV or RandomizedSearchCV.
-- Cross-validation for improved model evaluation.
-- Feature importance visualization.
-- Comparison with Random Forest, AdaBoost, and Gradient Boosting.
-- Training on real-world datasets.
-
----
-
 ## Conclusion
 
 This project demonstrates the implementation of the XGBoost Classifier for binary classification. The model achieved **89% accuracy** while maintaining balanced precision and recall across both classes, highlighting the effectiveness of Extreme Gradient Boosting for solving classification problems.
